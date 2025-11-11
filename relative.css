@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffd5d5;
+  margin: 0;
+  padding: 20px;
+}
+
+.box-container {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+
+.box {
+  width: 100px;
+  height: 100px;
+  background: #4dabf7;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 10px;
+}
+
+.relative-box {
+  position: relative;
+  height: 150px;
+  background: #cdeaff;
+}
+
+.relative-box .box {
+  position: relative;
+  top: 20px;  
+  left: 20px; 
+  transition: all 1s;
+}
+
+.relative-box .box:hover {
+  top: 0;
+  left: 0;
+  background: #1c7ed6;
+}
+
